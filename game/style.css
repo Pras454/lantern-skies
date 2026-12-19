@@ -1,0 +1,8 @@
+* { box-sizing: border-box; }
+html, body { margin: 0; height: 100%; background: #10182e; }
+body { display: grid; place-items: center; font-family: Georgia, 'Times New Roman', serif; }
+#stage { position: relative; width: min(100vw, 177.78vh); }
+canvas { display: block; width: 100%; height: auto; border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0,0,0,.55); cursor: crosshair; }
+#hint { position: absolute; left: 0; right: 0; bottom: -26px; text-align: center;
+  color: #93a7c9; font-size: 14px; letter-spacing: .04em; }
